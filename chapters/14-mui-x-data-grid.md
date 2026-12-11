@@ -17,7 +17,7 @@ MUI X also offers Pro and Premium packages with additional features. Check the c
 Each row needs a unique identifier. By default the grid looks for an `id` property; for other keys, use `getRowId`.
 
 ```jsx
-import { DataGrid } from '@mui/x-data-grid';';
+import { DataGrid } from '@mui/x-data-grid';
 
 const columns = [
   { field: 'name', headerName: 'Customer', flex: 1, minWidth: 160 },
@@ -108,3 +108,4 @@ Use four columns, ensure every customer has a unique `id`, put the grid in a fix
 - [MUI X Data Grid](https://mui.com/x/react-data-grid/)
 - [Data Grid quickstart](https://mui.com/x/react-data-grid/quickstart/)
 - [Pagination](https://mui.com/x/react-data-grid/pagination/)
+
