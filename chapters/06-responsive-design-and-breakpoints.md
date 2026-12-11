@@ -11,7 +11,7 @@ import Box from '@mui/material/Box';
 import Typography from '@mui/material/Typography';
 
 <Box sx={{ p: { xs: 2, md: 4 } }}>
-  <Typography variant={{ xs: 'h5', md: 'h3' }} component="h1">
+  <Typography variant="h3" component="h1" sx={{ fontSize: { xs: '1.5rem', md: '3rem' } }}>
     Responsive heading
   </Typography>
 </Box>
@@ -153,3 +153,4 @@ function DashboardHeader() {
 - [Breakpoints](https://mui.com/material-ui/customization/breakpoints/)
 - [Responsive values in the `sx` prop](https://mui.com/system/getting-started/usage/#responsive-values)
 - [useMediaQuery](https://mui.com/material-ui/react-use-media-query/)
+
