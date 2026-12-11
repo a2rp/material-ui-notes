@@ -14,7 +14,7 @@ The finished screen should include:
 
 ## Complete single-file example
 
-Save this as `src/App.jsx` in a React app with Material UI installed. The current Grid API uses responsive `size` values.
+Save this as `src/App.jsx` in a React app with Material UI and `@mui/icons-material` installed. The current Grid API uses responsive `size` values.
 
 ```jsx
 import * as React from 'react';
@@ -22,6 +22,7 @@ import AddIcon from '@mui/icons-material/Add';
 import MenuIcon from '@mui/icons-material/Menu';
 import AppBar from '@mui/material/AppBar';
 import Button from '@mui/material/Button';
+import Box from '@mui/material/Box';
 import Card from '@mui/material/Card';
 import CardContent from '@mui/material/CardContent';
 import Container from '@mui/material/Container';
@@ -278,3 +279,4 @@ Add `status` to each row, store `statusFilter` in state, and filter with both co
 - [Drawer](https://mui.com/material-ui/react-drawer/)
 - [Table](https://mui.com/material-ui/react-table/)
 - [Responsive design](https://mui.com/material-ui/customization/breakpoints/)
+
