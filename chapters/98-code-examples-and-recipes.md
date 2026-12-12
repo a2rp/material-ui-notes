@@ -214,3 +214,7 @@ Wrap the page in `AppProviders`. Place the form in a `Container` and `Stack`. Us
 - Keep user-visible state clear and accessible.
 - Prefer derived values and shared theme tokens.
 - Confirm framework and package APIs for the versions in your project.
+
+## References
+
+- [Material UI documentation](https://mui.com/material-ui/getting-started/); 
